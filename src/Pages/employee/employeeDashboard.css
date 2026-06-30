@@ -1,0 +1,139 @@
+/* Employee dashboard project-specific additions.
+   Base layout/styles are reused from hiringManagerDashboard.css */
+
+.emp-posted {
+  font-size: 12px;
+  color: #9aa3b2;
+  font-weight: 500;
+  margin-left: auto;
+}
+
+.emp-manager {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.emp-card-actions {
+  justify-content: center;
+}
+
+.emp-apply-btn {
+  padding: 10px 22px;
+  background-color: #4361ee;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.emp-apply-btn:hover {
+  background-color: #3851d4;
+}
+
+.emp-applied {
+  background-color: #d1fae5;
+  color: #047857;
+  cursor: default;
+}
+
+.emp-applied:hover {
+  background-color: #d1fae5;
+}
+
+/* Apply application modal */
+.emp-apply-role {
+  font-weight: 400;
+  color: #9aa3b2;
+  font-size: 14px;
+}
+
+.emp-file-input {
+  padding: 9px 12px;
+  border: 1px dashed #c3cfe0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.emp-file-name {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #4361ee;
+}
+
+/* Confirmation dialog */
+.emp-dialog-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(30, 42, 58, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.emp-dialog {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 28px 32px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.emp-dialog-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.emp-dialog-success {
+  background-color: #16a34a;
+}
+
+.emp-dialog-error {
+  background-color: #dc2626;
+}
+
+.emp-dialog h4 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #1e2a3a;
+}
+
+.emp-dialog p {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 560px) {
+  .emp-card-actions {
+    justify-content: flex-start;
+  }
+  .emp-apply-btn {
+    width: 100%;
+  }
+  .emp-posted {
+    margin-left: 0;
+  }
+  .emp-dialog {
+    width: 90%;
+    max-width: 320px;
+    padding: 24px 20px;
+  }
+}

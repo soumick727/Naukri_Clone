@@ -1,0 +1,563 @@
+/* Shared layout chrome for account / settings pages */
+.acc-page {
+  min-height: 100vh;
+  background-color: #eef4fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: left;
+}
+
+.acc-brand {
+  cursor: pointer;
+  user-select: none;
+}
+
+.acc-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  padding: 24px 32px;
+  align-items: start;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* Left navigation rail */
+.acc-nav {
+  background-color: #fff;
+  border: 1px solid #e6ecf5;
+  border-radius: 12px;
+  padding: 14px;
+  position: sticky;
+  top: 24px;
+}
+
+.acc-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2a5db0;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.acc-back:hover {
+  background-color: #f3f7fd;
+}
+
+.acc-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #2d3a52;
+  text-decoration: none;
+  margin-top: 2px;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.acc-nav-item:hover {
+  background-color: #f3f7fd;
+}
+
+.acc-nav-icon {
+  display: inline-flex;
+  color: #6b7891;
+}
+
+.acc-nav-active {
+  background-color: #eaf1ff;
+  color: #1e3a5f;
+  font-weight: 600;
+}
+
+.acc-nav-active .acc-nav-icon {
+  color: #2a5db0;
+}
+
+/* Content area */
+.acc-content {
+  min-width: 0;
+}
+
+.acc-content-head {
+  margin-bottom: 18px;
+}
+
+.acc-content-head h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #15233f;
+}
+
+.acc-content-head p {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: #6b7891;
+}
+
+/* Reusable cards & form bits used by account pages */
+.acc-card {
+  background-color: #fff;
+  border: 1px solid #e6ecf5;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.acc-card-title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: #15233f;
+}
+
+.acc-card-sub {
+  margin: 0 0 18px;
+  font-size: 13px;
+  color: #6b7891;
+}
+
+/* Profile header */
+.acc-profile-head {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.acc-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2a5db0, #14274a);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.acc-profile-name {
+  margin: 0;
+  font-size: 22px;
+  color: #15233f;
+}
+
+.acc-profile-headline {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #4a5870;
+}
+
+.acc-profile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6b7891;
+}
+
+.acc-profile-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.acc-badge {
+  display: inline-block;
+  background-color: #eef4ff;
+  color: #2a5db0;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+/* Completion bar */
+.acc-completion {
+  margin-top: 18px;
+}
+
+.acc-completion-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: #4a5870;
+  margin-bottom: 6px;
+}
+
+.acc-progress {
+  height: 8px;
+  background-color: #eef1f6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.acc-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2a5db0, #4caf7d);
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+/* Skill chips */
+.acc-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.acc-chip {
+  background-color: #eef4ff;
+  color: #234a86;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 16px;
+}
+
+/* Detail grid */
+.acc-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 28px;
+}
+
+.acc-detail label {
+  display: block;
+  font-size: 12px;
+  color: #8590a4;
+  margin-bottom: 3px;
+}
+
+.acc-detail span {
+  font-size: 14px;
+  color: #1f2d44;
+  font-weight: 500;
+}
+
+/* Forms */
+.acc-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 20px;
+}
+
+.acc-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.acc-field.acc-field-full {
+  grid-column: 1 / -1;
+}
+
+.acc-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2d3a52;
+  margin-bottom: 6px;
+}
+
+.acc-input,
+.acc-textarea,
+.acc-select {
+  border: 1px solid #d6deea;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #1f2d44;
+  font-family: inherit;
+  background-color: #fff;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.acc-input:focus,
+.acc-textarea:focus,
+.acc-select:focus {
+  border-color: #2a5db0;
+  box-shadow: 0 0 0 3px rgba(42, 93, 176, 0.12);
+}
+
+.acc-textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.acc-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.acc-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.acc-btn-primary {
+  background: linear-gradient(135deg, #2a5db0, #1e3a5f);
+  color: #fff;
+}
+
+.acc-btn-primary:hover {
+  opacity: 0.93;
+}
+
+.acc-btn-ghost {
+  background-color: #fff;
+  border: 1px solid #d6deea;
+  color: #2d3a52;
+}
+
+.acc-btn-ghost:hover {
+  background-color: #f3f7fd;
+}
+
+.acc-saved {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #e7f6ee;
+  color: #1f7a4d;
+  border: 1px solid #bfe6cf;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13.5px;
+  margin-bottom: 18px;
+}
+
+/* Toggle rows (settings / notifications / privacy) */
+.acc-toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.acc-toggle-row:last-child {
+  border-bottom: none;
+}
+
+.acc-toggle-text strong {
+  display: block;
+  font-size: 14px;
+  color: #1f2d44;
+}
+
+.acc-toggle-text span {
+  font-size: 12.5px;
+  color: #8590a4;
+}
+
+/* Switch */
+.acc-switch {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.acc-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.acc-slider {
+  position: absolute;
+  inset: 0;
+  background-color: #cbd5e3;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.acc-slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  top: 3px;
+  background-color: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.acc-switch input:checked + .acc-slider {
+  background-color: #2a5db0;
+}
+
+.acc-switch input:checked + .acc-slider::before {
+  transform: translateX(20px);
+}
+
+/* Notifications list */
+.acc-notif {
+  display: flex;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.acc-notif:last-child {
+  border-bottom: none;
+}
+
+.acc-notif-dot {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.acc-notif-body strong {
+  display: block;
+  font-size: 14px;
+  color: #1f2d44;
+}
+
+.acc-notif-body p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #6b7891;
+}
+
+.acc-notif-time {
+  font-size: 11.5px;
+  color: #a0aabd;
+  margin-top: 4px;
+  display: block;
+}
+
+.acc-unread {
+  background-color: #f7faff;
+  margin: 0 -12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 8px;
+}
+
+/* FAQ / Help */
+.acc-faq {
+  border: 1px solid #e6ecf5;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.acc-faq-q {
+  width: 100%;
+  text-align: left;
+  background-color: #fff;
+  border: none;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2d44;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.acc-faq-q:hover {
+  background-color: #f7faff;
+}
+
+.acc-faq-a {
+  padding: 0 16px 14px;
+  font-size: 13.5px;
+  color: #5a6679;
+  line-height: 1.55;
+}
+
+.acc-help-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.acc-help-card {
+  background-color: #fff;
+  border: 1px solid #e6ecf5;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.acc-help-card .acc-help-ic {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background-color: #eef4ff;
+  color: #2a5db0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.acc-help-card strong {
+  display: block;
+  font-size: 14.5px;
+  color: #15233f;
+}
+
+.acc-help-card span {
+  font-size: 12.5px;
+  color: #6b7891;
+}
+
+/* Danger zone */
+.acc-danger {
+  border-color: #f3c9c2;
+}
+
+.acc-btn-danger {
+  background-color: #fff;
+  border: 1px solid #e0432a;
+  color: #e0432a;
+}
+
+.acc-btn-danger:hover {
+  background-color: #fdecea;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .acc-shell {
+    grid-template-columns: 1fr;
+  }
+  .acc-nav {
+    position: static;
+  }
+  .acc-detail-grid,
+  .acc-form-grid,
+  .acc-help-cards {
+    grid-template-columns: 1fr;
+  }
+}

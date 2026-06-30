@@ -1,0 +1,629 @@
+/* Hiring Manager dashboard — resource search layout */
+.hm-page {
+  min-height: 100vh;
+  background-color: #eef4fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: left;
+}
+
+/* Top bar */
+.hm-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e3a5f;
+  color: #fff;
+  padding: 14px 32px;
+}
+
+.hm-topbar h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.hm-topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+}
+
+.hm-role-badge {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.hm-logout-btn {
+  background-color: #ff7555;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.hm-logout-btn:hover {
+  background-color: #e85f40;
+}
+
+/* Layout */
+.hm-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  padding: 24px 32px;
+  align-items: start;
+}
+
+/* Filters sidebar */
+.hm-filters {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(30, 58, 95, 0.06);
+  position: sticky;
+  top: 24px;
+}
+
+.hm-filters-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.hm-filters-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1e2a3a;
+}
+
+.hm-reset-link {
+  background: none;
+  border: none;
+  color: #4361ee;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hm-reset-link:hover {
+  text-decoration: underline;
+}
+
+.hm-filter-group {
+  margin-bottom: 16px;
+}
+
+.hm-filter-group label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.hm-select-wrap {
+  position: relative;
+}
+
+.hm-select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #9aa3b2;
+  border-bottom: 2px solid #9aa3b2;
+  transform: translateY(-65%) rotate(45deg);
+  pointer-events: none;
+}
+
+.hm-filter-group select {
+  width: 100%;
+  padding: 10px 32px 10px 12px;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1e2a3a;
+  background-color: #fff;
+  appearance: none;
+  cursor: pointer;
+}
+
+.hm-filter-group select:focus {
+  outline: none;
+  border-color: #4361ee;
+}
+
+.hm-apply-btn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  background-color: #4361ee;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hm-apply-btn:hover {
+  background-color: #3851d4;
+}
+
+/* Main column */
+.hm-main {
+  min-width: 0;
+}
+
+.hm-searchbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  box-shadow: 0 2px 10px rgba(30, 58, 95, 0.06);
+  margin-bottom: 20px;
+}
+
+.hm-searchbar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: #1e2a3a;
+  background: transparent;
+}
+
+.hm-results-head {
+  margin-bottom: 16px;
+}
+
+.hm-results-head h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e2a3a;
+}
+
+.hm-results-head p {
+  margin: 4px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.hm-empty {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* Add Resource button */
+.hm-results-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.hm-add-btn {
+  background-color: #16a34a;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.hm-add-btn:hover {
+  background-color: #128a3e;
+}
+
+/* Post a Job button + posted toast */
+.hm-head-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.hm-post-btn {
+  background-color: #4361ee;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.hm-post-btn:hover {
+  background-color: #3851d4;
+}
+
+.hm-job-toast {
+  background-color: #e7f6ee;
+  color: #1f7a4d;
+  border: 1px solid #bfe6cf;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 13.5px;
+  margin-bottom: 16px;
+}
+
+/* Modal */
+.hm-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.hm-modal {
+  background-color: #fff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 640px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  text-align: left;
+}
+
+.hm-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.hm-modal-head h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e2a3a;
+}
+
+.hm-modal-close {
+  background: none;
+  border: none;
+  font-size: 26px;
+  line-height: 1;
+  color: #9aa3b2;
+  cursor: pointer;
+}
+
+.hm-modal-close:hover {
+  color: #1e2a3a;
+}
+
+.hm-modal-form {
+  padding: 22px 24px;
+}
+
+.hm-modal-error {
+  background-color: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.hm-form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.hm-form-field {
+  flex: 1;
+  margin-bottom: 16px;
+  min-width: 0;
+}
+
+.hm-form-row .hm-form-field {
+  margin-bottom: 0;
+}
+
+.hm-form-field label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.hm-form-field input,
+.hm-form-field select,
+.hm-form-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1e2a3a;
+  background-color: #fff;
+}
+
+.hm-form-field textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.hm-form-field input:focus,
+.hm-form-field select:focus,
+.hm-form-field textarea:focus {
+  outline: none;
+  border-color: #4361ee;
+}
+
+.hm-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.hm-btn-secondary {
+  background-color: #f1f3f7;
+  color: #2c3645;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hm-btn-secondary:hover {
+  background-color: #e3e7ee;
+}
+
+.hm-btn-primary {
+  background-color: #4361ee;
+  color: #fff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hm-btn-primary:hover {
+  background-color: #3851d4;
+}
+
+@media (max-width: 600px) {
+  .hm-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  .hm-form-row .hm-form-field {
+    margin-bottom: 16px;
+  }
+}
+
+/* Resource card */
+.hm-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hm-card {
+  display: flex;
+  gap: 18px;
+  background-color: #fff;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 10px rgba(30, 58, 95, 0.06);
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hm-card:hover {
+  box-shadow: 0 4px 16px rgba(30, 58, 95, 0.1);
+}
+
+.hm-card-selected {
+  border-color: #5bb8e8;
+  box-shadow: 0 0 0 3px rgba(91, 184, 232, 0.15);
+}
+
+.hm-card-avatar {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.hm-card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.hm-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hm-card-top h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e2a3a;
+}
+
+.hm-avail {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hm-avail-green {
+  color: #16a34a;
+}
+
+.hm-avail-amber {
+  color: #e0a93b;
+}
+
+.hm-avail-red {
+  color: #dc2626;
+}
+
+.hm-card-meta {
+  margin: 8px 0 0;
+  color: #5a6473;
+  font-size: 14px;
+}
+
+.hm-card-project {
+  margin: 10px 0 0;
+  color: #5a6473;
+  font-size: 14px;
+}
+
+.hm-card-project strong,
+.hm-card-meta strong {
+  color: #1e2a3a;
+}
+
+.hm-card-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.hm-skill {
+  background-color: #f1f3f7;
+  color: #2c3645;
+  padding: 7px 16px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.hm-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.hm-icon-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f1f3f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hm-icon-btn:hover {
+  background-color: #e3e7ee;
+}
+
+@media (max-width: 880px) {
+  .hm-layout {
+    grid-template-columns: 1fr;
+  }
+  .hm-filters {
+    position: static;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hm-topbar {
+    padding: 12px 20px;
+  }
+  .hm-layout {
+    padding: 18px 20px;
+    gap: 18px;
+  }
+  .hm-results-head h2 {
+    font-size: 19px;
+  }
+}
+
+/* Smartphone */
+@media (max-width: 560px) {
+  .hm-topbar {
+    padding: 10px 14px;
+  }
+  .hm-topbar h1 {
+    font-size: 16px;
+  }
+  .hm-layout {
+    padding: 14px;
+    gap: 14px;
+  }
+  .hm-card {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+  .hm-card-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  .hm-results-head {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .hm-add-btn {
+    width: 100%;
+  }
+  .hm-head-actions {
+    width: 100%;
+  }
+  .hm-head-actions button {
+    flex: 1;
+  }
+  .hm-card-top h4 {
+    font-size: 16px;
+  }
+  .hm-modal-head,
+  .hm-modal-form {
+    padding: 16px;
+  }
+  .hm-modal-actions {
+    flex-direction: column-reverse;
+  }
+  .hm-modal-actions button {
+    width: 100%;
+  }
+}
+

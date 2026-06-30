@@ -1,0 +1,351 @@
+/* ============================================================
+   Career Portal — shared authentication styles (Login & Sign Up)
+   Professional, client-ready design.
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+.cp-auth {
+  display: flex;
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f3f6fb;
+  text-align: left;
+}
+
+/* ---------- Brand / Left panel ---------- */
+.cp-brand {
+  flex: 1.05;
+  background: linear-gradient(150deg, #14274a 0%, #1e3a5f 45%, #2a5db0 100%);
+  color: #ffffff;
+  padding: 56px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.cp-brand::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  bottom: -120px;
+  width: 360px;
+  height: 360px;
+  background: rgba(255, 117, 85, 0.18);
+  border-radius: 50%;
+}
+
+.cp-brand::before {
+  content: "";
+  position: absolute;
+  left: -80px;
+  top: -80px;
+  width: 240px;
+  height: 240px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+}
+
+.cp-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.cp-logo-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #ff7555, #ff9472);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(255, 117, 85, 0.4);
+}
+
+.cp-logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.cp-logo-text span {
+  color: #ff9472;
+}
+
+.cp-brand-body {
+  position: relative;
+  z-index: 1;
+  max-width: 460px;
+}
+
+.cp-brand-body h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
+.cp-brand-body p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #d4ddee;
+  margin: 0 0 32px;
+}
+
+.cp-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cp-features li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 15px;
+  color: #eaf0fa;
+}
+
+.cp-feature-check {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7ee6a8;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.cp-brand-foot {
+  position: relative;
+  z-index: 1;
+  font-size: 13px;
+  color: #aab9d4;
+}
+
+/* ---------- Form / Right panel ---------- */
+.cp-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.cp-card {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 44px 48px;
+  box-shadow: 0 18px 50px rgba(20, 39, 74, 0.12);
+}
+
+.cp-card-head {
+  margin-bottom: 28px;
+}
+
+.cp-card-head h2 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #14274a;
+}
+
+.cp-card-head p {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7689;
+}
+
+/* ---------- Fields ---------- */
+.cp-row {
+  display: flex;
+  gap: 16px;
+}
+
+.cp-row .cp-field {
+  flex: 1;
+}
+
+.cp-field {
+  margin-bottom: 18px;
+}
+
+.cp-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3a4761;
+  margin-bottom: 7px;
+}
+
+.cp-input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1.5px solid #dde3ec;
+  border-radius: 9px;
+  font-size: 15px;
+  color: #14274a;
+  background: #fbfcfe;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cp-input::placeholder {
+  color: #aab2c2;
+}
+
+.cp-input:focus {
+  outline: none;
+  border-color: #2a5db0;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(42, 93, 176, 0.12);
+}
+
+select.cp-input {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239aa3b2' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+}
+
+.cp-input.cp-invalid {
+  border-color: #e5484d;
+  background: #fff7f7;
+}
+
+.cp-input.cp-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.12);
+}
+
+.cp-error-text {
+  display: block;
+  margin-top: 6px;
+  font-size: 12.5px;
+  color: #e5484d;
+}
+
+/* ---------- Buttons ---------- */
+.cp-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  background: linear-gradient(135deg, #2a5db0, #1e3a5f);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.05s ease;
+}
+
+.cp-btn:hover {
+  opacity: 0.94;
+}
+
+.cp-btn:active {
+  transform: translateY(1px);
+}
+
+/* ---------- Misc ---------- */
+.cp-switch {
+  margin: 22px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #6b7689;
+}
+
+.cp-switch a {
+  color: #2a5db0;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.cp-switch a:hover {
+  text-decoration: underline;
+}
+
+.cp-alert {
+  padding: 11px 14px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  margin-bottom: 20px;
+}
+
+.cp-alert-error {
+  background: #fdeced;
+  color: #b4282d;
+  border: 1px solid #f6cdcf;
+}
+
+.cp-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 18px;
+  color: #aab2c2;
+  font-size: 12px;
+}
+
+.cp-divider::before,
+.cp-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e6eaf1;
+}
+
+.cp-demo {
+  background: #f3f6fb;
+  border: 1px solid #e6eaf1;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 12.5px;
+  color: #5a6577;
+  line-height: 1.7;
+}
+
+.cp-demo strong {
+  display: block;
+  color: #14274a;
+  margin-bottom: 4px;
+  font-size: 12.5px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 920px) {
+  .cp-brand {
+    display: none;
+  }
+  .cp-form-side {
+    flex: 1;
+  }
+}
+
+@media (max-width: 520px) {
+  .cp-card {
+    padding: 32px 24px;
+  }
+  .cp-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
